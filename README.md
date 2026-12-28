@@ -1,5 +1,19 @@
 # SVG Render Workflow
 
+[Gallery](#gallery) · [Source assets](#source-assets) · [Build](#build) · [Viewer controls](#viewer-controls) · [Hardware target](#hardware-target)
+
+**Just browsing?** Open the [contact sheet](renders/big-eazy/display/proof-pack/contact-sheet.png) or [animated proof](renders/big-eazy/display/proof-pack/preview.gif) without downloading the 3D models.
+
+For documentation work, skip automatic Git LFS downloads. The repository still contains regular media files, so the clone can take time.
+
+```sh
+GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/tyhallcsu/big-eazy-spindisplay.git
+cd big-eazy-spindisplay
+git lfs ls-files
+```
+
+To work with a specific model, use `git lfs pull --include="source/big-eazy-v2/full.glb"` with the path you need. A small text pointer is not a model. Check available disk space before fetching every variant.
+
 This repo turns logo SVGs into reusable 3D assets and public-ready example renders. The workflow is manifest-driven, supports multiple logos, and can build both faithful and display-optimized variants.
 
 Current Big Eazy concept work is tuned first for a `22-23.6 inch` single-fan hologram display in the `MSBHZ-YY60-S4` class, assuming a clear acrylic or glass-style front cover. That means the pipeline favors center-weighted composition, thicker readable forms, safe silhouette massing, and black-background contrast over delicate decorative effects that only look good in a flat browser preview.
